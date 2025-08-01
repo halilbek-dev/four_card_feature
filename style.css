@@ -1,0 +1,145 @@
+body {
+    background: rgb(255, 255, 255);
+    padding: 40px;
+    margin: 0;
+    font-family: Arial, sans-serif;
+    max-height: 100vh;
+    max-width: 100vw;
+}
+
+main > div, .both-containers > div{
+    width: 320px;
+    height: 260px;
+    border-radius: 4px;
+    margin: 14px;
+    padding: 20px;
+    text-align: left;
+    box-shadow: 0 0 5px 5px rgba(0, 0, 0, 0.1);
+}
+
+ .container-1, .container-4 {
+        width: 320px;
+}
+
+.container-1 {
+    border-top: 6px solid red;
+}
+
+.container-2 {
+    border-top: 6px solid blue;
+}
+
+.container-3 {
+    border-top: 6px solid green;
+}
+
+.container-4 {
+    border-top: 6px solid yellow;
+}
+
+.icon {
+    display: flex;
+    flex-direction: row;
+    justify-content: end;
+    align-items: center;
+    width: 100%;
+    height: 100%;
+}
+
+img {
+    height: 66px;
+    margin: 15px;
+}
+
+h2 {
+    font-size: 20px;
+    margin: 2px;
+}
+
+.container-1 ,
+.container-2 , 
+.container-3 , 
+.container-4 {
+    font-size: 0.892rem;
+    line-height: 20px;
+    color: rgb(141, 141, 141);
+    margin: 8px;
+    width: 270px;
+    font-weight: Arial;
+}
+
+.container-1, .container-4 {
+    margin-top: 30px;
+}
+
+.wrap {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+}
+
+.text-1 {
+    font-size: 38px;
+    font-weight: bold;
+    margin-bottom: 10px;
+    line-height: 2.4rem;
+    width: 480px;
+    color: rgb(73, 66, 66);
+}
+
+.exclusive {
+    font-weight: 300;
+    color: rgb(141, 141, 141);
+}
+
+.text-2 {
+    font-size: 18px;
+    color: rgb(141, 141, 141);
+    line-height: 1.5rem;
+    margin-top: 20px;
+    margin-bottom: 2.7rem;
+    width: 500px;
+}
+
+main {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+}
+
+@media  screen and (max-width: 500px){
+    main {
+        display: grid;
+        grid-template-columns: 300px;
+        padding-right: 20px;
+    }
+
+    .text-1 {
+        font-size: 23px;
+        width: 280px;
+    }
+
+    .text-2 {
+        width: 280px;
+    }
+
+    .container-1, .container-2, .container-3, .container-4 {
+        margin: 10px;
+        height: 260px;
+        box-shadow: 0 0 5px 5px rgba(0, 0, 0, 0.1);
+        flex: 1;
+    }
+
+    .container-1, .container-4 {
+        width: 320px;
+}
+
+
+
+
+
+    
+}
